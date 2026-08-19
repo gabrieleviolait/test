@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Testa in Giù — concept satirico di lampada-scultura. Iscriviti alla lista d'attesa senza pagamento, senza preordine e senza impegno.">
+  <meta name="theme-color" content="#0b0b0b">
+  <meta property="og:title" content="A Testa in Giù — Concept Lamp">
+  <meta property="og:description" content="Una scultura capovolta. Una lampada accesa. Lista d'attesa senza pagamento e senza impegno.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/og.jpg">
+  <title>A Testa in Giù — Concept Lamp</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="A Testa in Giù, home">
+      <span class="brand-mark" aria-hidden="true">↓</span>
+      <span>A TESTA IN GIÙ</span>
+    </a>
+    <nav aria-label="Navigazione principale">
+      <a href="#concept">Concept</a>
+      <a href="#waitlist">Lista d'attesa</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">OBJECT / SATIRE / LIGHT</p>
+        <h1 id="hero-title">Una scultura.<br>Capovolta,<br><em>fa luce.</em></h1>
+        <p class="hero-lead">Un concept di lampada-scultura irriverente: da busto a oggetto luminoso con un gesto semplice. Nessun prodotto è ancora in vendita.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#waitlist">Entra nella lista</a>
+          <a class="button button-ghost" href="#concept">Scopri il concept</a>
+        </div>
+        <p class="microcopy">Gratis · Nessun pagamento · Nessun preordine · Nessun impegno</p>
+      </div>
+      <figure class="hero-art">
+        <img src="assets/concept.webp" alt="Render concettuale di una lampada-scultura satirica mostrata a testa in giù" width="1183" height="1329" fetchpriority="high">
+        <figcaption>Render concettuale — il prodotto finale, se realizzato, potrà differire.</figcaption>
+      </figure>
+    </section>
+
+    <section class="ticker" aria-label="Caratteristiche del concept">
+      <span>CAPOVOLGI</span><span>•</span><span>ACCENDI</span><span>•</span><span>SCULTURA</span><span>•</span><span>LUCE</span><span>•</span><span>SATIRA</span>
+    </section>
+
+    <section class="concept section" id="concept">
+      <div class="section-intro">
+        <p class="eyebrow">01 / IL CONCEPT</p>
+        <h2>Dritto è un busto.<br>A testa in giù cambia funzione.</h2>
+      </div>
+      <div class="concept-grid">
+        <article class="concept-card">
+          <span class="card-index">01</span>
+          <h3>Scultura</h3>
+          <p>Un oggetto decorativo volutamente provocatorio, progettato come opera di design satirico e non come memorabilia celebrativa.</p>
+        </article>
+        <article class="concept-card">
+          <span class="card-index">02</span>
+          <h3>Gesto</h3>
+          <p>La rotazione di 180° è parte dell'idea: il significato visivo cambia insieme alla funzione dell'oggetto.</p>
+        </article>
+        <article class="concept-card">
+          <span class="card-index">03</span>
+          <h3>Luce</h3>
+          <p>Nella versione futura, il capovolgimento potrà attivare una sorgente luminosa integrata. Il meccanismo definitivo è ancora in sviluppo.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="statement section">
+      <p class="statement-kicker">NON È UN PREORDINE.</p>
+      <p class="statement-text">Questa pagina serve esclusivamente a misurare l'interesse per il concept. L'iscrizione alla lista non costituisce acquisto, prenotazione, contratto, caparra o promessa di vendita.</p>
+    </section>
+
+    <section class="waitlist section" id="waitlist" aria-labelledby="waitlist-title">
+      <div class="waitlist-copy">
+        <p class="eyebrow">02 / LISTA D'ATTESA</p>
+        <h2 id="waitlist-title">Vuoi sapere se diventerà reale?</h2>
+        <p>Lascia solo la tua e-mail. Ti contatteremo esclusivamente per aggiornamenti sostanziali sul progetto, come prototipo, disponibilità o eventuale apertura delle vendite.</p>
+        <ul class="trust-list">
+          <li>Nessun pagamento.</li>
+          <li>Nessun obbligo di acquisto.</li>
+          <li>Nessuna garanzia che il prodotto venga realizzato.</li>
+          <li>Niente newsletter generiche o cessione dei dati per marketing.</li>
+        </ul>
+      </div>
+
+      <div class="form-shell">
+        <form id="waitlist-form" action="/api/waitlist" method="post" novalidate>
+          <div class="field">
+            <label for="email">E-mail</label>
+            <input id="email" name="email" type="email" autocomplete="email" inputmode="email" placeholder="nome@email.it" maxlength="254" required>
+            <p class="field-help">È l'unico dato che ti chiediamo.</p>
+          </div>
+
+          <div class="honeypot" aria-hidden="true">
+            <label for="website">Non compilare questo campo</label>
+            <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+          </div>
+
+          <label class="consent">
+            <input id="consent" name="consent" type="checkbox" value="yes" required>
+            <span>Ho letto l'<a href="privacy.html" target="_blank" rel="noopener">informativa privacy</a> e acconsento all'uso della mia e-mail esclusivamente per ricevere aggiornamenti relativi a questo concept. Posso revocare il consenso in qualsiasi momento.</span>
+          </label>
+
+          <button class="button button-primary button-full" type="submit">ENTRA NELLA LISTA ↓</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
+          <p class="legal-mini">L'invio del form non costituisce preordine né prenotazione e non attribuisce priorità, diritto all'acquisto o prezzo garantito.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="disclaimer section" aria-labelledby="disclaimer-title">
+      <div>
+        <p class="eyebrow">03 / CONTESTO</p>
+        <h2 id="disclaimer-title">Satira, non celebrazione.</h2>
+      </div>
+      <p>Il concept utilizza riferimenti a una figura storica del fascismo italiano in chiave satirica, critica e di design. Non è affiliato a organizzazioni politiche, non promuove ideologie fasciste e non intende glorificare regimi, violenza o discriminazione.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>A TESTA IN GIÙ</strong>
+      <p>Concept indipendente di Gabriele Viola.</p>
+    </div>
+    <div class="footer-links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="cookie.html">Cookie Policy</a>
+      <a href="legal.html">Note legali</a>
+      <a href="mailto:business@gabrieleviola.it">Contatti</a>
+    </div>
+    <p class="footer-note">© <span id="year">2026</span> Gabriele Viola. Concept non ancora commercializzato.</p>
+  </footer>
+</body>
+</html>
