@@ -1,0 +1,12 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "test-3gp",
+  "pages_build_output_dir": "./public",
+  "d1_databases": [
+    {
+      "binding": "WAITLIST",
+      "database_name": "testa-in-giu-waitlist",
+      "database_id": "23c5e90b-9e7f-4e49-b41a-869b12c00755"
+    }
+  ]
+}
